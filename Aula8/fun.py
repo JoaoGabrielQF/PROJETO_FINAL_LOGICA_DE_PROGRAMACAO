@@ -28,7 +28,7 @@ def criar():
     livro['autor'] = input('informe o autor: ').strip().lower()
     njson = input('insira o nome do arquivo da tabela dos livros: ').strip().lower()
     livros.append(livro)
-    with open(fr'C:\GIT\Logica_De_Programacao_Aula\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
+    with open(fr'C:\GIT\projetos_finais\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
         json.dump(livros,f,ensure_ascii=False, indent=4)
 
 #criando a função de adicionar livros
@@ -45,7 +45,7 @@ def att():
     limpar()
     #insere o arquivo do livro no json
     njson = input('insira o nome da tabela do arquivo do livro: ').strip().lower()
-    with open(fr'C:\GIT\Logica_De_Programacao_Aula\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
+    with open(fr'C:\GIT\projetos_finais\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
         json.dump(livros,f,ensure_ascii=False, indent=4)
 
 #criando a função de listar os livros na pasta
@@ -54,7 +54,7 @@ def rd():
     limpar()
     #inserir o nome do arquivo json
     njson = input('insira o nome do arquivo da tabela dos livros: ').strip().lower()
-    with open(fr'C:\GIT\Logica_De_Programacao_Aula\Aula8\{njson}', 'r', encoding= 'utf-8') as f:
+    with open(fr'C:\GIT\projetos_finais\Aula8\{njson}', 'r', encoding= 'utf-8') as f:
         #escrevendo os livros do json na tela
         livros = json.load(f)
         for livro in livros:
@@ -67,6 +67,6 @@ def exc():
     global livros
     limpar()
     njson = input('insira o nome da tabela que deseja limpar: ').strip().lower()
-    with open(fr'C:\GIT\Logica_De_Programacao_Aula\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
+    with open(fr'C:\GIT\projetos_finais\Aula8\{njson}', 'w', encoding= 'utf-8') as f:
         #substitui o json com uma lista vazia
         json.dump(excluir,f,ensure_ascii=False, indent=4)
