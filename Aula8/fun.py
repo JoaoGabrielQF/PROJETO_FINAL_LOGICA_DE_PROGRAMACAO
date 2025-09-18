@@ -11,8 +11,8 @@ def menu():
     limpar()
     print(f'{"-"*50}MENU{"-"*50}')
     print('1 - adicionar livro')
-    print('2 - atualizar livros')
-    print('3 - listar livros')
+    print('2 - listar livros')
+    print('3 - atualizar livros')
     print('4 - excluir livro')
     print('5 - sair do sistema')
 
